@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #161b22;
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+/* Monaco editor container */
+.monaco-container {
+  border-radius: 0;
+}
+
+/* Smooth transitions */
+.panel-transition {
+  transition: all 0.2s ease;
+}
+
+/* Glow effects */
+.glow-blue {
+  box-shadow: 0 0 20px rgba(88, 166, 255, 0.15);
+}
+.glow-green {
+  box-shadow: 0 0 20px rgba(63, 185, 80, 0.15);
+}
+.glow-red {
+  box-shadow: 0 0 20px rgba(248, 81, 73, 0.15);
+}
+
+/* Badge animations */
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.badge-live {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.2s ease forwards;
+}
+
+/* Code blocks in explainer */
+.explainer-content pre {
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+}
+
+.explainer-content code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  background: #21262d;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #79c0ff;
+}
+
+.explainer-content strong {
+  color: #e6edf3;
+}
+
+.explainer-content ol, .explainer-content ul {
+  padding-left: 20px;
+}
+
+.explainer-content li {
+  margin-bottom: 6px;
+  color: #8b949e;
+}
